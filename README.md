@@ -1,3 +1,5 @@
+**IMPORTANT Update December 2026**: Archived: Mozilla introduced native OLED ("Darkest") theme support in recent Firefox/Fennec releases (v161+), making binary APK patching unnecessary. This repository is kept public for reference only, you don't need to install this anymore for OLED.
+
 # Fennec-OLEDDark
 
 Shamelessly copied from [Ironfox-OLEDDark](https://github.com/ArtikusHG/Ironfox-OLEDDark). However, I found the changes IronFox makes to stock Firefox for Android more annoying than helpful, so this repo does the same exact changes but to a more faithful fork. As such, it will be less privacy-conscious than IronFox, but come with Google Search.
